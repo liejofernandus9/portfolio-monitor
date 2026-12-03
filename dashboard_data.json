@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-02T11:58:51.864458",
-  "test_day": 169,
+  "generated_at": "2026-12-03T16:04:21.971757",
+  "test_day": 170,
   "test_total_days": 60,
   "test_ends": "August 15, 2026",
   "cash_balance": 1847.5,
   "total_deposited": 2250.0,
   "total_invested": 402.5,
-  "portfolio_value": 371.44,
-  "unrealized_pl": -31.04,
+  "portfolio_value": 376.1,
+  "unrealized_pl": -26.38,
   "next_deposit": "November 23, 2026",
-  "our_return_pct": -83.49,
-  "qqq_return_pct": -10.02,
-  "voo_return_pct": -0.3,
+  "our_return_pct": -83.28,
+  "qqq_return_pct": -9.36,
+  "voo_return_pct": -2.26,
   "positions": [
     {
       "symbol": "QQQ",
-      "market_value": 371.442728,
-      "unrealized_pl": -31.037271,
-      "unrealized_plpc": -7.712,
+      "market_value": 376.104675,
+      "unrealized_pl": -26.375324,
+      "unrealized_plpc": -6.553000000000001,
       "avg_entry": 720.880767,
       "amount_invested": 227.5,
       "conviction_pct": 0,
@@ -558,6 +558,34 @@
       "reason": "",
       "role": "",
       "insider_name": "BURNS URSULA M"
+    },
+    {
+      "timestamp": "2026-12-03T16:03:46.606410",
+      "type": "REFRESH",
+      "ticker": "",
+      "source": "System",
+      "score": 0,
+      "conviction_pct": 0,
+      "allocation": 0,
+      "analysis": "Watchlist rebuilt from 13F filings: 35 tickers, 0 held by 2+ managers. Next refresh in 28 days.",
+      "order_id": "",
+      "reason": "",
+      "role": "",
+      "insider_name": ""
+    },
+    {
+      "timestamp": "2026-12-03T16:04:01.443688",
+      "type": "WATCH",
+      "ticker": "YPF",
+      "source": "Alvarez Jose Daniel ()",
+      "score": 2,
+      "conviction_pct": 0,
+      "allocation": 0,
+      "analysis": "Alvarez Jose Daniel () filed a P transaction on YPF. Score 2/10 \u2014 below the 6/10 buy threshold, so no trade was placed. Held by: Druckenmiller. Reasons: Insider buy (P) (+3), Small transaction ($3,550) (\u22121)",
+      "order_id": "",
+      "reason": "",
+      "role": "",
+      "insider_name": "Alvarez Jose Daniel"
     }
   ],
   "trade_history": [
@@ -852,7 +880,7 @@
       "cik": "0001656456"
     }
   ],
-  "last_fund_refresh": "2026-11-04T20:31:38.238660",
-  "fund_refresh_in": 1,
+  "last_fund_refresh": "2026-12-03T16:03:46.606377",
+  "fund_refresh_in": 28,
   "day60_verdict": "Verdict unavailable."
 }
