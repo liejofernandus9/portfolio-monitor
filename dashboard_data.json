@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-18T18:22:21.539655",
-  "test_day": 186,
+  "generated_at": "2026-12-21T21:50:30.940408",
+  "test_day": 189,
   "test_total_days": 60,
   "test_ends": "August 14, 2026",
-  "cash_balance": 1847.5,
-  "total_deposited": 2250.0,
+  "cash_balance": 2097.5,
+  "total_deposited": 2500.0,
   "total_invested": 402.5,
-  "portfolio_value": 377.09,
-  "unrealized_pl": -25.39,
-  "next_deposit": "November 23, 2026",
-  "our_return_pct": -83.24,
-  "qqq_return_pct": -9.15,
-  "voo_return_pct": -3.65,
+  "portfolio_value": 378.38,
+  "unrealized_pl": -24.1,
+  "next_deposit": "January 04, 2027",
+  "our_return_pct": -84.86,
+  "qqq_return_pct": -8.84,
+  "voo_return_pct": -0.35,
   "positions": [
     {
       "symbol": "QQQ",
-      "market_value": 377.087313,
-      "unrealized_pl": -25.392686,
-      "unrealized_plpc": -6.308999999999999,
+      "market_value": 378.377584,
+      "unrealized_pl": -24.102415,
+      "unrealized_plpc": -5.988,
       "avg_entry": 720.880767,
       "amount_invested": 227.5,
       "conviction_pct": 0,
@@ -27,20 +27,6 @@
     }
   ],
   "signal_log": [
-    {
-      "timestamp": "2026-06-29T16:46:35.283671",
-      "type": "13F",
-      "ticker": "",
-      "source": "David Tepper / Appaloosa",
-      "score": 0,
-      "conviction_pct": 0,
-      "allocation": 0,
-      "analysis": "New 13F filing by David Tepper / Appaloosa (2026-05-15). Holdings overlap with 0 watchlist tickers. Flagged for cross-tier scoring.",
-      "order_id": "",
-      "reason": "",
-      "role": "",
-      "insider_name": ""
-    },
     {
       "timestamp": "2026-07-06T16:43:31.375584",
       "type": "DEPOSIT",
@@ -726,6 +712,20 @@
       "reason": "",
       "role": "",
       "insider_name": "Flatt Bruce"
+    },
+    {
+      "timestamp": "2026-12-21T21:49:59.311367",
+      "type": "DEPOSIT",
+      "ticker": "",
+      "source": "System",
+      "score": 0,
+      "conviction_pct": 0,
+      "allocation": 250.0,
+      "analysis": "Biweekly deposit +$250.00. Cash = $2097.50. Next deposit: January 04, 2027",
+      "order_id": "",
+      "reason": "",
+      "role": "",
+      "insider_name": ""
     }
   ],
   "trade_history": [
@@ -1021,6 +1021,6 @@
     }
   ],
   "last_fund_refresh": "2026-12-03T16:03:46.606377",
-  "fund_refresh_in": 13,
+  "fund_refresh_in": 10,
   "day60_verdict": "Verdict unavailable."
 }
