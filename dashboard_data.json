@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-22T20:06:37.496052",
-  "test_day": 190,
+  "generated_at": "2026-12-23T19:44:28.359049",
+  "test_day": 191,
   "test_total_days": 60,
   "test_ends": "August 14, 2026",
   "cash_balance": 2097.5,
   "total_deposited": 2500.0,
   "total_invested": 402.5,
-  "portfolio_value": 372.53,
-  "unrealized_pl": -29.95,
+  "portfolio_value": 376.85,
+  "unrealized_pl": -25.63,
   "next_deposit": "January 04, 2027",
-  "our_return_pct": -85.1,
-  "qqq_return_pct": -10.26,
-  "voo_return_pct": -3.78,
+  "our_return_pct": -84.93,
+  "qqq_return_pct": -9.2,
+  "voo_return_pct": -3.04,
   "positions": [
     {
       "symbol": "QQQ",
-      "market_value": 372.534238,
-      "unrealized_pl": -29.945761,
-      "unrealized_plpc": -7.4399999999999995,
+      "market_value": 376.847237,
+      "unrealized_pl": -25.632762,
+      "unrealized_plpc": -6.369,
       "avg_entry": 720.880767,
       "amount_invested": 227.5,
       "conviction_pct": 0,
@@ -1021,6 +1021,6 @@
     }
   ],
   "last_fund_refresh": "2026-12-03T16:03:46.606377",
-  "fund_refresh_in": 9,
+  "fund_refresh_in": 8,
   "day60_verdict": "Verdict unavailable."
 }
