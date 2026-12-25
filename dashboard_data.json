@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-24T19:39:48.448444",
-  "test_day": 192,
+  "generated_at": "2026-12-25T19:27:31.776873",
+  "test_day": 193,
   "test_total_days": 60,
   "test_ends": "August 14, 2026",
   "cash_balance": 2097.5,
   "total_deposited": 2500.0,
   "total_invested": 402.5,
-  "portfolio_value": 379.52,
-  "unrealized_pl": -22.96,
+  "portfolio_value": 380.12,
+  "unrealized_pl": -22.36,
   "next_deposit": "January 04, 2027",
-  "our_return_pct": -84.82,
+  "our_return_pct": -84.8,
   "qqq_return_pct": -8.59,
   "voo_return_pct": 0.39,
   "positions": [
     {
       "symbol": "QQQ",
-      "market_value": 379.515992,
-      "unrealized_pl": -22.964007,
-      "unrealized_plpc": -5.7059999999999995,
+      "market_value": 380.124558,
+      "unrealized_pl": -22.355441,
+      "unrealized_plpc": -5.554,
       "avg_entry": 720.880767,
       "amount_invested": 227.5,
       "conviction_pct": 0,
@@ -27,20 +27,6 @@
     }
   ],
   "signal_log": [
-    {
-      "timestamp": "2026-07-06T16:43:31.375584",
-      "type": "DEPOSIT",
-      "ticker": "",
-      "source": "System",
-      "score": 0,
-      "conviction_pct": 0,
-      "allocation": 250.0,
-      "analysis": "Biweekly deposit +$250.00. Cash = $325.00. Next deposit: July 20, 2026",
-      "order_id": "",
-      "reason": "",
-      "role": "",
-      "insider_name": ""
-    },
     {
       "timestamp": "2026-07-07T16:08:52.418222",
       "type": "PARKED",
@@ -726,6 +712,20 @@
       "reason": "",
       "role": "",
       "insider_name": ""
+    },
+    {
+      "timestamp": "2026-12-25T19:27:12.982661",
+      "type": "WATCH",
+      "ticker": "TSM",
+      "source": "Yuan Lipen ()",
+      "score": 3,
+      "conviction_pct": 0,
+      "allocation": 0,
+      "analysis": "Yuan Lipen () filed a P transaction on TSM. Score 3/10 \u2014 below the 6/10 buy threshold, so no trade was placed. Held by: Druckenmiller. Reasons: Insider buy (P) (+3)",
+      "order_id": "",
+      "reason": "",
+      "role": "",
+      "insider_name": "Yuan Lipen"
     }
   ],
   "trade_history": [
@@ -1021,6 +1021,6 @@
     }
   ],
   "last_fund_refresh": "2026-12-03T16:03:46.606377",
-  "fund_refresh_in": 7,
+  "fund_refresh_in": 6,
   "day60_verdict": "Verdict unavailable."
 }
